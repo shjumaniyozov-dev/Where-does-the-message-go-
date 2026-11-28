@@ -1,0 +1,33 @@
+q=2 N=8 seed=1 beta=4.0 t=3.0 mu=6.0 tout=3.0: dense 0.746666929132  ED 0.746666929132
+q=2 N=8 seed=1 beta=4.0 t=3.0 mu=-6.0 tout=3.0: dense 0.746666929132  ED 0.746666929132
+q=2 N=8 seed=1 beta=0.0 t=2.0 mu=10.0 tout=-2.0: dense 0.731240160363  ED 0.731240160363
+q=2 N=8 seed=1 beta=10.0 t=1.5 mu=3.0 tout=1.5: dense 0.213922919101  ED 0.213922919101
+q=2 N=8 seed=1: H_R sign -1 (TFD residual 2.0e-17)
+q=2 N=8 seed=2 beta=4.0 t=3.0 mu=6.0 tout=3.0: dense 0.736015534826  ED 0.736015534826
+q=2 N=8 seed=2 beta=4.0 t=3.0 mu=-6.0 tout=3.0: dense 0.736015534826  ED 0.736015534826
+q=2 N=8 seed=2 beta=0.0 t=2.0 mu=10.0 tout=-2.0: dense 0.056668155006  ED 0.056668155006
+q=2 N=8 seed=2 beta=10.0 t=1.5 mu=3.0 tout=1.5: dense 0.199030238682  ED 0.199030238682
+q=2 N=8 seed=2: H_R sign -1 (TFD residual 3.6e-17)
+q=4 N=8 seed=1 beta=4.0 t=3.0 mu=6.0 tout=3.0: dense 0.549923627494  ED 0.549923627494
+q=4 N=8 seed=1 beta=4.0 t=3.0 mu=-6.0 tout=3.0: dense 0.288066442596  ED 0.288066442596
+q=4 N=8 seed=1 beta=0.0 t=2.0 mu=10.0 tout=-2.0: dense 1.301242396029  ED 1.301242396029
+q=4 N=8 seed=1 beta=10.0 t=1.5 mu=3.0 tout=1.5: dense 0.187605796783  ED 0.187605796783
+q=4 N=8 seed=1: H_R sign +1 (TFD residual 7.3e-18)
+q=4 N=8 seed=2 beta=4.0 t=3.0 mu=6.0 tout=3.0: dense 0.357756617244  ED 0.357756617244
+q=4 N=8 seed=2 beta=4.0 t=3.0 mu=-6.0 tout=3.0: dense 0.190959014382  ED 0.190959014382
+q=4 N=8 seed=2 beta=0.0 t=2.0 mu=10.0 tout=-2.0: dense 1.220395231314  ED 1.220395231314
+q=4 N=8 seed=2 beta=10.0 t=1.5 mu=3.0 tout=1.5: dense 0.186188544192  ED 0.186188544192
+q=4 N=8 seed=2: H_R sign +1 (TFD residual 6.2e-18)
+q=6 N=8 seed=1 beta=4.0 t=3.0 mu=6.0 tout=3.0: dense 0.657940180013  ED 0.657940180013
+q=6 N=8 seed=1 beta=4.0 t=3.0 mu=-6.0 tout=3.0: dense 0.657844237393  ED 0.657844237393
+q=6 N=8 seed=1 beta=0.0 t=2.0 mu=10.0 tout=-2.0: dense 1.598727700747  ED 1.598727700747
+q=6 N=8 seed=1 beta=10.0 t=1.5 mu=3.0 tout=1.5: dense 0.199528976127  ED 0.199528976127
+q=6 N=8 seed=1: H_R sign -1 (TFD residual 1.3e-18)
+q=6 N=8 seed=2 beta=4.0 t=3.0 mu=6.0 tout=3.0: dense 0.628859565659  ED 0.628859565659
+q=6 N=8 seed=2 beta=4.0 t=3.0 mu=-6.0 tout=3.0: dense 0.628497818431  ED 0.628497818431
+q=6 N=8 seed=2 beta=0.0 t=2.0 mu=10.0 tout=-2.0: dense 1.577736598903  ED 1.577736598903
+q=6 N=8 seed=2 beta=10.0 t=1.5 mu=3.0 tout=1.5: dense 0.196846095126  ED 0.196846095126
+q=6 N=8 seed=2: H_R sign -1 (TFD residual 8.9e-19)
+max |U chi U^+ - expected|      = 5.912818000777993e-15
+Proposition 6, dense: max |I-2| = 1.7763568394002505e-15
+dense vs syk_tw ED, max |dI|    = 5.162537064506978e-15

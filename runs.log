@@ -1,0 +1,6 @@
+B done 507.6163227558136
+C done 348.40310859680176
+A done 1346.5590469837189
+X done 938.2 s (run_exchange.py X)
+C2 done 471.8 s (run_C_ext.py)
+D done 537.9 s (21 couplings)
